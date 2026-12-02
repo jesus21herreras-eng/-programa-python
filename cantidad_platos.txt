@@ -1,0 +1,16 @@
+====================================================================
+REPORTE DE CANTIDADES POR PLATO DEL MENÚ (1 - 7)
+Estudiante: Jesús David Herrera Salazar | Grupo: 213022_68 | CEAD: Valledupar
+====================================================================
+N°   | Nombre del Plato         | Categoría        | Cantidad
+--------------------------------------------------------------------
+1    | Bandeja Paisa            | Platos Fuertes   |        2
+2    | Ajiaco Santafereño       | Platos Fuertes   |        0
+3    | Arroz con Pollo          | Platos Fuertes   |        2
+4    | Jugo de Maracuyá         | Bebidas          |        0
+5    | Limonada de Coco         | Bebidas          |        3
+6    | Flan de Caramelo         | Postres          |        2
+7    | Ensalada César           | Entradas         |        0
+====================================================================
+TOTAL DE UNIDADES SELECCIONADAS: 9
+====================================================================

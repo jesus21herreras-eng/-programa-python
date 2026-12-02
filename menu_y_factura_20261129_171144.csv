@@ -1,0 +1,16 @@
+﻿SECCIÓN: MENÚ GENERAL Y PROMOCIÓN
+Producto;Categoría;Precio Base;Precio Final Unitario;Promoción Aplicada
+Bandeja Paisa;Platos Fuertes;34000.00;28900.00;Sí (15%)
+Ajiaco Santafereño;Platos Fuertes;28000.00;23800.00;Sí (15%)
+Arroz con Pollo;Platos Fuertes;22000.00;22000.00;No
+Jugo de Maracuyá;Bebidas;7000.00;7000.00;No
+Limonada de Coco;Bebidas;9500.00;9500.00;No
+Flan de Caramelo;Postres;11000.00;11000.00;No
+Ensalada César;Entradas;18000.00;18000.00;No
+
+SECCIÓN: PLATOS ESCOGIDOS Y PRECIO FINAL A PAGAR
+Producto;Categoría;Cantidad;Precio Base Unit.;Precio Final Unit.;Subtotal a Pagar;Estado Promoción
+
+Total Base (sin promoción);0.00
+Ahorro por Promoción;0.00
+PRECIO FINAL A PAGAR;0.00

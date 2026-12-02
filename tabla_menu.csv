@@ -1,0 +1,8 @@
+﻿Numero;Producto;Categoria;Precio_Base;Precio_Final;Estado_Promocion
+1;Bandeja Paisa;Platos Fuertes;34000.00;28900.00;Promocion 15%
+2;Ajiaco Santafereño;Platos Fuertes;28000.00;23800.00;Promocion 15%
+3;Arroz con Pollo;Platos Fuertes;22000.00;22000.00;Sin promocion
+4;Jugo de Maracuyá;Bebidas;7000.00;7000.00;Sin promocion
+5;Limonada de Coco;Bebidas;9500.00;9500.00;Sin promocion
+6;Flan de Caramelo;Postres;11000.00;11000.00;Sin promocion
+7;Ensalada César;Entradas;18000.00;18000.00;Sin promocion

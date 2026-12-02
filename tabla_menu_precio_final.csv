@@ -1,0 +1,4 @@
+ID,Producto,Categoria,Precio_Base,Precio_Final_A_Pagar,Estado_Promocion
+1,Bandeja Paisa,Platos Fuertes,34000.00,28900.00,Promo 15% aplicada
+5,Limonada de Coco,Bebidas,9500.00,9500.00,Sin promoción
+6,Flan de Caramelo,Postres,11000.00,11000.00,Sin promoción

@@ -1,0 +1,16 @@
+================================================================================
+TABLA DE MENÚ Y PROMOCIONES DEL RESTAURANTE
+Estudiante: Jesús David Herrera Salazar | Grupo: 213022_68
+Programa: Ingeniería Multimedia | CEAD: Valledupar
+Regla de promoción: 15% dto. en 'Platos Fuertes' con precio base > $25,000.00
+================================================================================
+N°  | Producto               | Categoría       |  Precio Base | Precio Final | Estado
+--------------------------------------------------------------------------------
+1   | Bandeja Paisa          | Platos Fuertes  | $  34,000.00 | $  28,900.00 | Promocion 15%
+2   | Ajiaco Santafereño     | Platos Fuertes  | $  28,000.00 | $  23,800.00 | Promocion 15%
+3   | Arroz con Pollo        | Platos Fuertes  | $  22,000.00 | $  22,000.00 | Sin promocion
+4   | Jugo de Maracuyá       | Bebidas         | $   7,000.00 | $   7,000.00 | Sin promocion
+5   | Limonada de Coco       | Bebidas         | $   9,500.00 | $   9,500.00 | Sin promocion
+6   | Flan de Caramelo       | Postres         | $  11,000.00 | $  11,000.00 | Sin promocion
+7   | Ensalada César         | Entradas        | $  18,000.00 | $  18,000.00 | Sin promocion
+================================================================================

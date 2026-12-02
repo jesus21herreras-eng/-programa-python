@@ -1,0 +1,8 @@
+﻿Opción;Producto;Categoría;Precio Base Unit.;Precio Final Unit.;Promoción Aplicada;Cantidad;Subtotal a Pagar
+1;Bandeja Paisa;Platos Fuertes;34000.00;28900.00;Sí (15%);2;57800.00
+5;Limonada de Coco;Bebidas;9500.00;9500.00;No;2;19000.00
+6;Flan de Caramelo;Postres;11000.00;11000.00;No;2;22000.00
+
+;;;;;;TOTAL SIN DESCUENTO:;109000.00
+;;;;;;TOTAL AHORRADO:;10200.00
+;;;;;;TOTAL FINAL A PAGAR:;98800.00
